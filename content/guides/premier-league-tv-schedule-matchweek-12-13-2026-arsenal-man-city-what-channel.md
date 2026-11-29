@@ -86,6 +86,8 @@ To see every game this week you need Peacock plus a service with USA Network. Ch
 
 ## Also on TV this week
 
+Next up: NBC Sports has posted the Matchweek 14 US channels (updated Nov 28). The north London derby, Tottenham vs Arsenal, is on USA Network Sunday, Dec 6, Chelsea vs Liverpool is on NBCSN and Peacock, and Forest vs Brighton is on NBC. The full list is in our [Matchweek 14 TV schedule](/guides/premier-league-tv-schedule-matchweek-14-2026-tottenham-arsenal-chelsea-liverpool-what-channel/).
+
 Last weekend's games, including Liverpool's 4-0 win over Manchester United, are in our [Matchweek 11 TV schedule](/guides/premier-league-tv-schedule-matchweek-11-2026-liverpool-man-united-what-channel/). Thanksgiving Day's NFL tripleheader and the rest of the holiday slate are in our [Thanksgiving 2026 sports TV guide](/guides/what-sports-are-on-tv-thanksgiving-2026-nfl-college-football-basketball-what-channel/). Rivalry Week is in the [college football Week 13 TV schedule](/guides/college-football-week-13-2026-tv-schedule-rivalry-week-black-friday-what-channel/), and college hoops' Feast Week is in the [Nov 24-30 college basketball schedule](/guides/college-basketball-tv-schedule-nov-24-30-2026-feast-week-duke-uconn-players-era-what-channel/). For American soccer, see the [MLS Cup Playoffs TV schedule](/guides/mls-cup-playoffs-2026-tv-schedule-what-channel-every-game-is-on/).
 
 *Schedule source: NBC Sports' 2026-27 Premier League schedule (US channels and kickoff times for Matchweeks 12 and 13, updated Nov 23, 2026) and ESPN's Premier League listings for stadiums, results and standings, as of Nov 24, 2026. Times and channels can change, so check with NBC Sports or your provider before kickoff.*
