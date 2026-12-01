@@ -74,4 +74,4 @@ All of these are legal, licensed options. Lineups vary by ZIP code and plan, so 
 
 If you want one service for national games plus your local team, [DIRECTV Stream](/go/directv-stream/) carries ESPN, TNT and many regional sports networks. For out-of-market fans, [ESPN's streaming plans](/go/espn/) plus [HBO Max](/go/hbo-max/) cover most games.
 
-For how in-market and out-of-market rules work across every league, read our [guide to finding what channel the game is on](/guides/how-to-find-what-channel-the-game-is-on/). Following basketball too? See the [NBA national TV schedule](/guides/what-channel-are-nba-games-on-2026-27-national-tv-schedule/).
+For how in-market and out-of-market rules work across every league, read our [guide to finding what channel the game is on](/guides/how-to-find-what-channel-the-game-is-on/). This week's national games (Dec 1-7) are in our [NHL TV schedule for Dec 1-7](/guides/nhl-tv-schedule-dec-1-7-2026-national-games-tnt-nhl-network-espn-plus-what-channel/). Following basketball too? See the [NBA national TV schedule](/guides/what-channel-are-nba-games-on-2026-27-national-tv-schedule/).
