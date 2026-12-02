@@ -63,6 +63,7 @@ For the full season pattern of which nights belong to ESPN, TNT and NHL Network,
 
 ## Related schedules
 
+- [NHL TV schedule for Dec 8-14](/guides/nhl-tv-schedule-dec-8-14-2026-oilers-wild-penguins-panthers-tnt-espn-what-channel/): next week's national games, including Oilers at Wild on TNT and an ESPN doubleheader on Dec. 10.
 - [NBA Cup knockout rounds TV schedule](/guides/nba-cup-2026-knockout-rounds-tv-schedule-quarterfinals-celtics-pistons-what-channel/): the Dec 4-5 quarterfinals on Prime Video.
 - [NFL Week 13 TV schedule](/guides/nfl-week-13-2026-tv-schedule-what-channel-every-game-is-on/) for the football slate on the same days.
 - [Premier League Matchweek 14 TV schedule](/guides/premier-league-tv-schedule-matchweek-14-2026-tottenham-arsenal-chelsea-liverpool-what-channel/) for the weekend soccer.

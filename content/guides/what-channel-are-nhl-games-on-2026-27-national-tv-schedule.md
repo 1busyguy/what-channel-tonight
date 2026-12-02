@@ -19,36 +19,36 @@ faq:
 
 ## NHL national TV games, next two weeks
 
-These are the national broadcasts on the current NHL schedule. All times are Eastern. Games that only list ESPN+ for out-of-market fans aren't included here; see each team's page for those.
+These are the national broadcasts on the current NHL schedule, updated Dec. 2 from ESPN's schedule and the NHL's schedule feed. All times are Eastern. Games that only list ESPN+ for out-of-market fans aren't included here; see each team's page for those.
 
 | Date | Time (ET) | Matchup | National TV / stream |
 |---|---|---|---|
-| Mon, Oct 26 | 7:00 p.m. | Kings at Rangers | NHL Network |
-| Tue, Oct 27 | 8:00 p.m. | Bruins at Hurricanes | ESPN |
-| Tue, Oct 27 | 10:30 p.m. | Sabres at Sharks | ESPN |
-| Wed, Oct 28 | 7:30 p.m. | Flyers at Capitals | TNT, truTV |
-| Thu, Oct 29 | 7:30 p.m. | Blackhawks at Red Wings | ESPN+, Disney+, Hulu |
-| Thu, Oct 29 | 10:00 p.m. | Sabres at Ducks | ESPN+, Disney+, Hulu |
-| Fri, Oct 30 | 6:00 p.m. | Devils at Golden Knights | NHL Network |
-| Sun, Nov 1 | 1:00 p.m. | Jets at Hurricanes | NHL Network |
-| Sun, Nov 1 | 6:00 p.m. | Oilers at Rangers | NHL Network |
-| Mon, Nov 2 | 7:00 p.m. | Golden Knights at Bruins | NHL Network |
-| Tue, Nov 3 | 7:30 p.m. | Oilers at Devils | ESPN+, Disney+, Hulu |
-| Wed, Nov 4 | 7:30 p.m. | Blackhawks at Panthers | TNT, truTV |
-| Wed, Nov 4 | 10:00 p.m. | Sharks at Kings | TNT, truTV |
-| Thu, Nov 5 | 7:00 p.m. | Hurricanes at Islanders | ESPN+, Disney+, Hulu |
-| Thu, Nov 5 | 9:30 p.m. | Predators at Avalanche | ESPN+, Disney+, Hulu |
-| Fri, Nov 6 | 8:00 p.m. | Sharks at Wild | NHL Network |
-| Sat, Nov 7 | 1:00 p.m. | Blues at Predators | NHL Network |
-| Sat, Nov 7 | 7:00 p.m. | Mammoth at Senators | NHL Network |
-| Sun, Nov 8 | 1:00 p.m. | Panthers at Bruins | NHL Network |
-| Sun, Nov 8 | 7:00 p.m. | Devils at Maple Leafs | NHL Network |
+| Wed, Dec 2 | 7:30 p.m. | Lightning at Canadiens | TNT, truTV |
+| Thu, Dec 3 | 7:30 p.m. | Islanders at Flyers | ESPN+, Disney+, Hulu |
+| Thu, Dec 3 | 10:00 p.m. | Stars at Kraken | ESPN+, Disney+, Hulu |
+| Fri, Dec 4 | 8:00 p.m. | Blackhawks at Blues | NHL Network |
+| Sat, Dec 5 | 7:00 p.m. | Jets at Golden Knights | NHL Network |
+| Sun, Dec 6 | 3:00 p.m. | Sharks at Penguins | NHL Network |
+| Sun, Dec 6 | 8:00 p.m. | Sabres at Kraken | NHL Network |
+| Mon, Dec 7 | 1:00 p.m. | Avalanche at Islanders | NHL Network |
+| Mon, Dec 7 | 7:00 p.m. | Devils at Rangers | NHL Network |
+| Tue, Dec 8 | 8:00 p.m. | Avalanche at Blues | ESPN+, Disney+, Hulu |
+| Tue, Dec 8 | 8:00 p.m. | Oilers at Wild | TNT |
+| Wed, Dec 9 | 7:00 p.m. | Red Wings at Devils | TNT, truTV |
+| Wed, Dec 9 | 9:30 p.m. | Sharks at Kings | TNT, truTV |
+| Thu, Dec 10 | 7:00 p.m. | Penguins at Panthers | ESPN |
+| Thu, Dec 10 | 9:30 p.m. | Capitals at Kraken | ESPN |
+| Fri, Dec 11 | 7:00 p.m. | Rangers at Red Wings | NHL Network |
+| Sat, Dec 12 | 1:00 p.m. | Devils at Bruins | NHL Network |
+| Sat, Dec 12 | 7:00 p.m. | Oilers at Senators | NHL Network |
+| Sun, Dec 13 | 1:00 p.m. | Bruins at Hurricanes | NHL Network |
+| Mon, Dec 14 | 2:00 p.m. | Sabres at Senators | NHL Network |
 
 Schedules and channels can change, so confirm with your provider on game day. Games on NHL Network usually also air on the teams' local broadcasters in their home markets.
 
 ## Which night is on which channel
 
-The pattern for the next two weeks looks like this:
+The usual weekly pattern looks like this (some weeks swap nights, such as ESPN's Thursday doubleheader on Dec. 10):
 
 - **Tuesday:** ESPN national games, and some ESPN+ exclusives.
 - **Wednesday:** TNT and truTV, also streaming on HBO Max.
@@ -74,4 +74,4 @@ All of these are legal, licensed options. Lineups vary by ZIP code and plan, so 
 
 If you want one service for national games plus your local team, [DIRECTV Stream](/go/directv-stream/) carries ESPN, TNT and many regional sports networks. For out-of-market fans, [ESPN's streaming plans](/go/espn/) plus [HBO Max](/go/hbo-max/) cover most games.
 
-For how in-market and out-of-market rules work across every league, read our [guide to finding what channel the game is on](/guides/how-to-find-what-channel-the-game-is-on/). This week's national games (Dec 1-7) are in our [NHL TV schedule for Dec 1-7](/guides/nhl-tv-schedule-dec-1-7-2026-national-games-tnt-nhl-network-espn-plus-what-channel/). Following basketball too? See the [NBA national TV schedule](/guides/what-channel-are-nba-games-on-2026-27-national-tv-schedule/).
+For how in-market and out-of-market rules work across every league, read our [guide to finding what channel the game is on](/guides/how-to-find-what-channel-the-game-is-on/). Week-by-week details are in our [NHL TV schedule for Dec 1-7](/guides/nhl-tv-schedule-dec-1-7-2026-national-games-tnt-nhl-network-espn-plus-what-channel/) and [NHL TV schedule for Dec 8-14](/guides/nhl-tv-schedule-dec-8-14-2026-oilers-wild-penguins-panthers-tnt-espn-what-channel/). Following basketball too? See the [NBA national TV schedule](/guides/what-channel-are-nba-games-on-2026-27-national-tv-schedule/).
