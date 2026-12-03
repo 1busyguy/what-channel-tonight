@@ -65,6 +65,7 @@ For the full season pattern of which nights belong to ESPN, TNT and NHL Network,
 
 ## Related schedules
 
+- [NHL TV schedule for Dec 15-21](/guides/nhl-tv-schedule-dec-15-21-2026-global-series-germany-panthers-bruins-tnt-nhl-network-what-channel/): next week's national games, including the Blackhawks-Senators Global Series in Germany on NHL Network.
 - [NHL TV schedule for Dec 1-7](/guides/nhl-tv-schedule-dec-1-7-2026-national-games-tnt-nhl-network-espn-plus-what-channel/): last week's national games.
 - [NBA Cup knockout rounds TV schedule](/guides/nba-cup-2026-knockout-rounds-tv-schedule-quarterfinals-celtics-pistons-what-channel/): the semifinals on Prime Video and the Dec 11 final.
 - [NFL Week 14 TV schedule](/guides/nfl-week-14-2026-tv-schedule-what-channel-every-game-is-on/) for the football slate on the same days.
