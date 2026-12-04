@@ -74,6 +74,7 @@ For the full season pattern of which nights belong to ESPN, TNT and NHL Network,
 
 ## Related schedules
 
+- [NHL TV schedule for Dec 22-28](/guides/nhl-tv-schedule-dec-22-28-2026-christmas-break-blues-lightning-tnt-espn-plus-what-channel/): next week's national games and the Christmas break.
 - [NHL TV schedule for Dec 8-14](/guides/nhl-tv-schedule-dec-8-14-2026-oilers-wild-penguins-panthers-tnt-espn-what-channel/): last week's national games.
 - [NHL TV schedule for Dec 1-7](/guides/nhl-tv-schedule-dec-1-7-2026-national-games-tnt-nhl-network-espn-plus-what-channel/).
 - [NFL Week 15 TV schedule](/guides/nfl-week-15-2026-tv-schedule-what-channel-every-game-is-on/) for the football slate on the same days.
