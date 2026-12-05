@@ -101,6 +101,7 @@ For the full season pattern of which nights belong to ESPN, TNT and NHL Network,
 
 ## Related schedules
 
+- [NHL TV schedule for Dec 29-Jan 4](/guides/nhl-tv-schedule-dec-29-2026-jan-4-2027-winter-classic-avalanche-mammoth-tnt-what-channel/): next week's games, including the Winter Classic on New Year's Eve.
 - [NHL TV schedule for Dec 15-21](/guides/nhl-tv-schedule-dec-15-21-2026-global-series-germany-panthers-bruins-tnt-nhl-network-what-channel/): last week's national games, including the Global Series in Germany.
 - [NHL TV schedule for Dec 8-14](/guides/nhl-tv-schedule-dec-8-14-2026-oilers-wild-penguins-panthers-tnt-espn-what-channel/).
 - [NFL Week 16 TV schedule](/guides/nfl-week-16-2026-tv-schedule-christmas-games-what-channel/), including the Christmas games.

@@ -1,7 +1,7 @@
 ---
 title: "What Channel Are NHL Games On? 2026-27 National TV Schedule (ESPN, TNT, NHL Network, ESPN+)"
 h1: "What channel are NHL games on in 2026-27?"
-description: "NHL national games in 2026-27 air on ESPN, TNT and truTV, NHL Network, and streaming-only on ESPN+. See every national game through Dec. 22, why ESPN+ lists almost every game, and how to watch without cable."
+description: "NHL national games in 2026-27 air on ESPN, TNT and truTV, NHL Network, and streaming-only on ESPN+. See every national game through the Dec. 31 Winter Classic, why ESPN+ lists almost every game, and how to watch without cable."
 date: 2026-10-26
 faq:
   - q: "What channel is the NHL game on tonight?"
@@ -17,13 +17,12 @@ faq:
 ---
 **Short answer:** a national NHL game in 2026-27 is on **ESPN** (or ABC), **TNT** and **truTV**, or **NHL Network**, and a few national games stream only on **ESPN+**, also listed on **Disney+** and **Hulu**. Every other game is a **local broadcast** on your team's regional network, local station or team app, and streams on **ESPN+** if you live outside both teams' markets. Check our [NHL tonight page](/nhl/) for the channel of every game, every night.
 
-## NHL national TV games, Dec. 4-22
+## NHL national TV games, Dec. 5-31
 
-These are the national broadcasts on the current NHL schedule, updated Dec. 4 from ESPN's schedule and the NHL's schedule feed. All times are Eastern. Games that only list ESPN+ for out-of-market fans aren't included here; see each team's page for those. The NHL has no games Dec. 23-25 for the holiday break.
+These are the national broadcasts on the current NHL schedule, updated Dec. 5 from ESPN's schedule and the NHL's schedule feed. All times are Eastern. Games that only list ESPN+ for out-of-market fans aren't included here; see each team's page for those. The NHL has no games Dec. 23-25 for the holiday break, and as of Dec. 5 neither schedule lists national games from Dec. 26 to 30.
 
 | Date | Time (ET) | Matchup | National TV / stream |
 |---|---|---|---|
-| Fri, Dec 4 | 8:00 p.m. | Blackhawks at Blues | NHL Network |
 | Sat, Dec 5 | 7:00 p.m. | Jets at Golden Knights | NHL Network |
 | Sun, Dec 6 | 3:00 p.m. | Sharks at Penguins | NHL Network |
 | Sun, Dec 6 | 8:00 p.m. | Sabres at Kraken | NHL Network |
@@ -55,6 +54,7 @@ These are the national broadcasts on the current NHL schedule, updated Dec. 4 fr
 | Tue, Dec 22 | 7:00 p.m. | Blues at Lightning | TNT, truTV |
 | Tue, Dec 22 | 8:00 p.m. | Kings at Wild | ESPN+, Disney+, Hulu |
 | Tue, Dec 22 | 9:30 p.m. | Golden Knights at Ducks | TNT, truTV |
+| Thu, Dec 31 | 6:00 p.m. | Avalanche at Mammoth (Winter Classic, Rice-Eccles Stadium) | TNT, truTV (also HBO Max) |
 
 Schedules and channels can change, so confirm with your provider on game day. Games on NHL Network usually also air on the teams' local broadcasters in their home markets.
 
@@ -86,4 +86,4 @@ All of these are legal, licensed options. Lineups vary by ZIP code and plan, so 
 
 If you want one service for national games plus your local team, [DIRECTV Stream](/go/directv-stream/) carries ESPN, TNT and many regional sports networks. For out-of-market fans, [ESPN's streaming plans](/go/espn/) plus [HBO Max](/go/hbo-max/) cover most games.
 
-For how in-market and out-of-market rules work across every league, read our [guide to finding what channel the game is on](/guides/how-to-find-what-channel-the-game-is-on/). Week-by-week details are in our [NHL TV schedule for Dec 1-7](/guides/nhl-tv-schedule-dec-1-7-2026-national-games-tnt-nhl-network-espn-plus-what-channel/), [NHL TV schedule for Dec 8-14](/guides/nhl-tv-schedule-dec-8-14-2026-oilers-wild-penguins-panthers-tnt-espn-what-channel/) and [NHL TV schedule for Dec 15-21](/guides/nhl-tv-schedule-dec-15-21-2026-global-series-germany-panthers-bruins-tnt-nhl-network-what-channel/), which covers the Blackhawks-Senators Global Series games in Germany, and [NHL TV schedule for Dec 22-28](/guides/nhl-tv-schedule-dec-22-28-2026-christmas-break-blues-lightning-tnt-espn-plus-what-channel/), the holiday week. Following basketball too? See the [NBA national TV schedule](/guides/what-channel-are-nba-games-on-2026-27-national-tv-schedule/).
+For how in-market and out-of-market rules work across every league, read our [guide to finding what channel the game is on](/guides/how-to-find-what-channel-the-game-is-on/). Week-by-week details are in our [NHL TV schedule for Dec 1-7](/guides/nhl-tv-schedule-dec-1-7-2026-national-games-tnt-nhl-network-espn-plus-what-channel/), [NHL TV schedule for Dec 8-14](/guides/nhl-tv-schedule-dec-8-14-2026-oilers-wild-penguins-panthers-tnt-espn-what-channel/) and [NHL TV schedule for Dec 15-21](/guides/nhl-tv-schedule-dec-15-21-2026-global-series-germany-panthers-bruins-tnt-nhl-network-what-channel/), which covers the Blackhawks-Senators Global Series games in Germany, and [NHL TV schedule for Dec 22-28](/guides/nhl-tv-schedule-dec-22-28-2026-christmas-break-blues-lightning-tnt-espn-plus-what-channel/), the holiday week, and [NHL TV schedule for Dec 29-Jan 4](/guides/nhl-tv-schedule-dec-29-2026-jan-4-2027-winter-classic-avalanche-mammoth-tnt-what-channel/), which covers the Winter Classic in Salt Lake City. Following basketball too? See the [NBA national TV schedule](/guides/what-channel-are-nba-games-on-2026-27-national-tv-schedule/).
