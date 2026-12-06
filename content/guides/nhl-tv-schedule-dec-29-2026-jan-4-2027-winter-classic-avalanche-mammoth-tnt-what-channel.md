@@ -159,6 +159,7 @@ For the full season pattern of which nights belong to ESPN, TNT and NHL Network,
 
 ## Related schedules
 
+- [NHL TV schedule for Jan 5-11](/guides/nhl-tv-schedule-jan-5-11-2027-bruins-sabres-canadiens-tnt-espn-what-channel/): next week's games, with the Bruins on TNT twice and an ESPN Thursday doubleheader.
 - [NHL TV schedule for Dec 22-28](/guides/nhl-tv-schedule-dec-22-28-2026-christmas-break-blues-lightning-tnt-espn-plus-what-channel/): last week's national games and the Christmas break.
 - [NHL TV schedule for Dec 15-21](/guides/nhl-tv-schedule-dec-15-21-2026-global-series-germany-panthers-bruins-tnt-nhl-network-what-channel/), including the Global Series in Germany.
 - [NFL Week 17 TV schedule](/guides/nfl-week-17-2026-tv-schedule-new-years-games-what-channel/), including the New Year's games.
