@@ -13,11 +13,11 @@ faq:
   - q: "Do I need Netflix for the NFL Christmas games?"
     a: "For the two afternoon games, yes. Packers at Bears and Bills at Broncos are Netflix games and aren't on CBS, FOX, NBC or ESPN. The night game, Rams at Seahawks, is on FOX."
   - q: "Is there an NFL game on Christmas Eve 2026?"
-    a: "Yes. Houston Texans at Philadelphia Eagles is Thursday, Dec 24 at 8:15 p.m. ET on Prime Video. College football also has the New Mexico Bowl (2:30 p.m. ET) and the Hawai'i Bowl (7:00 p.m. ET), both on ESPN."
+    a: "Yes. Houston Texans at Philadelphia Eagles is Thursday, Dec 24 at 8:15 p.m. ET on Prime Video. College football also has the New Mexico Bowl, Wyoming vs Tulane (2:30 p.m. ET), and the Hawai'i Bowl, San Diego State vs UNLV (7:00 p.m. ET), both on ESPN."
   - q: "Are there NHL games on Christmas?"
     a: "No. ESPN's NHL schedule has no games on Dec 24 or Dec 25. The NHL returns Saturday, Dec 26 with 11 games on local team channels, with ESPN+ streaming out-of-market games."
   - q: "What sports are on TV the day after Christmas (Dec 26)?"
-    a: "Five bowl games (Pinstripe, Duke's Mayo and Cactus on ABC; Fenway and 68 Ventures on ESPN), an NFL Network doubleheader at 4:30 and 8:00 p.m. ET, two NBA TV games, 11 NHL games and the Premier League's Boxing Day matches, which NBC Sports carries in the US."
+    a: "Five bowl games (Virginia-Northwestern in the Pinstripe, Illinois-North Carolina in the Duke's Mayo and Minnesota-UCF in the Cactus on ABC; James Madison-Pittsburgh in the Fenway and Marshall-Central Michigan in the 68 Ventures on ESPN), an NFL Network doubleheader at 4:30 and 8:00 p.m. ET, two NBA TV games, 11 NHL games and the Premier League's Boxing Day matches, which NBC Sports carries in the US."
 ---
 **Short answer:** Christmas Day 2026 is **Friday, Dec 25**, and it's a basketball and football doubleheader all day. The NBA has **five games on ABC and ESPN** (noon to 10:30 p.m. ET), led by **Spurs at Knicks** and **76ers at Lakers**. The NFL has **Packers at Bears** and **Bills at Broncos on [Netflix](/go/netflix/)**, then **Rams at Seahawks on FOX** at night. Christmas Eve has **Texans at Eagles on [Prime Video](/go/prime-video/)** and two bowl games on ESPN, and Dec 26 brings five more bowls, an **NFL Network** doubleheader, the NHL's return and Boxing Day soccer. Our [tonight page](/) lists every game's channel each night.
 
@@ -64,24 +64,24 @@ The two afternoon games are streaming games: they aren't on CBS, FOX, NBC or ESP
 
 | Time (ET) | Sport | Matchup | TV / stream |
 |---|---|---|---|
-| 2:30 p.m. | College football | Isleta New Mexico Bowl (Albuquerque) | ESPN |
-| 7:00 p.m. | College football | Sheraton Hawai'i Bowl (Honolulu) | ESPN |
+| 2:30 p.m. | College football | Isleta New Mexico Bowl: Wyoming vs Tulane (Albuquerque) | ESPN |
+| 7:00 p.m. | College football | Sheraton Hawai'i Bowl: San Diego State vs UNLV (Honolulu) | ESPN |
 | **8:15 p.m.** | **NFL** | **[Texans](/nfl/houston-texans/) at [Eagles](/nfl/philadelphia-eagles/)** (Lincoln Financial Field) | **Prime Video** |
 
-Texans at Eagles is Thursday Night Football, so it streams on [Prime Video](/go/prime-video/) nationally. Like every TNF game, it also airs on a local over-the-air station in the Houston and Philadelphia markets. The bowl matchups are set after conference championship weekend, when the bowl lineup is announced on Dec 6; our [bowl schedule](/guides/college-football-bowl-schedule-2026-27-tv-channels-what-channel-every-bowl-game-is-on/) has every game's channel. ESPN's schedules show no NBA or NHL games on Christmas Eve.
+Texans at Eagles is Thursday Night Football, so it streams on [Prime Video](/go/prime-video/) nationally. Like every TNF game, it also airs on a local over-the-air station in the Houston and Philadelphia markets. The bowl matchups were announced on Dec 6; our [bowl schedule](/guides/college-football-bowl-schedule-2026-27-tv-channels-what-channel-every-bowl-game-is-on/) has every game's channel. ESPN's schedules show no NBA or NHL games on Christmas Eve.
 
 ## The day after Christmas (Saturday, Dec 26)
 
 | Time (ET) | Sport | Matchup | TV / stream |
 |---|---|---|---|
-| 12:00 p.m. | College football | Bad Boy Mowers Pinstripe Bowl (Yankee Stadium) | ABC |
+| 12:00 p.m. | College football | Bad Boy Mowers Pinstripe Bowl: Virginia vs Northwestern (Yankee Stadium) | ABC |
 | 1:00 p.m. | NBA | [Trail Blazers](/nba/portland-trail-blazers/) at [Wizards](/nba/washington-wizards/) | NBA TV |
-| 2:00 p.m. | College football | Wasabi Fenway Bowl (Fenway Park) | ESPN |
-| 3:30 p.m. | College football | Duke's Mayo Bowl (Charlotte) | ABC |
+| 2:00 p.m. | College football | Wasabi Fenway Bowl: James Madison vs Pittsburgh (Fenway Park) | ESPN |
+| 3:30 p.m. | College football | Duke's Mayo Bowl: Illinois vs North Carolina (Charlotte) | ABC |
 | **4:30 p.m.** | **NFL** | **To be announced (Week 16 pool)** | **NFL Network** |
-| 5:30 p.m. | College football | 68 Ventures Bowl (Mobile, Ala.) | ESPN |
+| 5:30 p.m. | College football | 68 Ventures Bowl: Marshall vs Central Michigan (Mobile, Ala.) | ESPN |
 | 6:00 p.m. | NHL | [Lightning](/nhl/tampa-bay-lightning/) at [Panthers](/nhl/florida-panthers/), first of 11 games | Local channels; ESPN+ out of market |
-| 7:30 p.m. | College football | Cactus Bowl (Tempe, Ariz.) | ABC |
+| 7:30 p.m. | College football | Cactus Bowl: Minnesota vs UCF (Tempe, Ariz.) | ABC |
 | **8:00 p.m.** | **NFL** | **To be announced (Week 16 pool)** | **NFL Network** |
 | 8:00 p.m. | NBA | [Suns](/nba/phoenix-suns/) at [Mavericks](/nba/dallas-mavericks/) | NBA TV |
 
@@ -135,7 +135,8 @@ Lineups vary by ZIP code, so check a service's channel list for your address bef
 - [NFL Week 16 TV schedule](/guides/nfl-week-16-2026-tv-schedule-christmas-games-what-channel/): every game from Christmas Eve through Monday night, Dec 28.
 - [NFL Week 17 TV schedule](/guides/nfl-week-17-2026-tv-schedule-new-years-games-what-channel/): the New Year's Eve and Jan 2 games.
 - [College football bowl schedule 2026-27](/guides/college-football-bowl-schedule-2026-27-tv-channels-what-channel-every-bowl-game-is-on/): every bowl and College Football Playoff game.
+- [College Football Playoff bracket and TV schedule](/guides/college-football-playoff-2026-27-bracket-tv-schedule-what-channel-every-cfp-game-is-on/): all 12 teams and every CFP game's channel, from the Dec. 18-19 first round to the Jan. 25 title game.
 - [NBA national TV schedule](/guides/what-channel-are-nba-games-on-2026-27-national-tv-schedule/) and [NHL national TV schedule](/guides/what-channel-are-nhl-games-on-2026-27-national-tv-schedule/).
 - [Thanksgiving 2026 sports TV guide](/guides/what-sports-are-on-tv-thanksgiving-2026-nfl-college-football-basketball-what-channel/) for the last big holiday weekend.
 
-*Schedule source: NBA.com and the ESPN Press Room (Christmas Day games, announced Aug 11, 2026), NFL.com's Week 16 schedule (as of Nov 25, 2026), and ESPN's NFL, NBA, NHL, college football and Premier League listings as of Nov 25, 2026. Times and channels can change, so confirm with your provider before tipoff or kickoff.*
+*Schedule source: NBA.com and the ESPN Press Room (Christmas Day games, announced Aug 11, 2026), NFL.com's Week 16 schedule (as of Nov 25, 2026), and ESPN's NFL, NBA, NHL, college football and Premier League listings as of Nov 25, 2026 (bowl matchups added Dec 7 from ESPN's college football listings). Times and channels can change, so confirm with your provider before tipoff or kickoff.*

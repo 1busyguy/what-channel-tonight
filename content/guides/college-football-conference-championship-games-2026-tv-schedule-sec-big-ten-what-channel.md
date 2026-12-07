@@ -17,7 +17,7 @@ faq:
   - q: "Who is playing in the conference championship games?"
     a: "As of Nov. 30, ESPN lists Texas vs Georgia (SEC), UCLA vs Indiana (Big Ten), Miami vs Wake Forest (ACC), Utah vs Texas Tech (Big 12), Boise State vs San Diego State (Pac-12), New Mexico vs North Dakota State (Mountain West), UTSA vs North Texas (American), Toledo vs Buffalo (MAC), Georgia Southern vs Louisiana Tech (Sun Belt) and Liberty vs Jacksonville State (Conference USA)."
   - q: "When is the College Football Playoff selection show?"
-    a: "The 12-team College Football Playoff field is revealed on Sunday, Dec. 6 from noon to 3 p.m. ET on ESPN, the day after the conference title games."
+    a: "The 12-team College Football Playoff field was revealed on Sunday, Dec. 6 on ESPN, the day after the conference title games. No. 1 Georgia, No. 2 Utah, No. 3 Notre Dame and No. 4 Wake Forest got byes, and the first round starts Friday, Dec. 18 with No. 9 Indiana at No. 8 BYU on ESPN. See our CFP bracket and TV schedule for every game."
 ---
 **Short answer:** conference championship weekend is **Friday, Dec. 4 and Saturday, Dec. 5, 2026**. Saturday's big three are the **ACC Championship on ABC (noon ET)**, the **SEC Championship on ABC (4 p.m.)** and the **Big Ten Championship on FOX (8 p.m.)**. Friday night has the **Big 12 Championship on ABC** and the **Pac-12 Championship at Boise State on CBS** (both 8 p.m.). With rivalry week done, every matchup is set: **No. 1 Georgia vs No. 3 Texas** in the SEC, **No. 9 UCLA vs No. 14 Indiana** in the Big Ten, **No. 7 Miami vs No. 8 Wake Forest** in the ACC and **No. 2 Utah vs No. 11 Texas Tech** in the Big 12. The **CFP selection show** follows on **Sunday, Dec. 6 at noon on ESPN**. Our [college football tonight page](/college-football/) shows every game's channel the day it's played.
 
@@ -68,21 +68,23 @@ All of these are legal, licensed options:
 
 Local channel lineups depend on your ZIP code, so check the service's lineup for your address before you pay. For the bigger picture, read our guide on [how to find what channel the game is on](/guides/how-to-find-what-channel-the-game-is-on/).
 
-## What comes next: the College Football Playoff first round
+## Results and what comes next: the College Football Playoff
 
-The selection show on Sunday, Dec. 6 sets the bracket. ESPN already lists the TV windows for the four first-round games, played at the higher seeds' campuses:
+Final scores, per ESPN: **Georgia 34, Texas 17** (SEC), **Indiana 31, UCLA 21** (Big Ten), **Wake Forest 34, Miami 31** (ACC), **Utah 34, Texas Tech 33** (Big 12), **Boise State 28, San Diego State 17** (Pac-12), **New Mexico 30, North Dakota State 27** (Mountain West), **UTSA 39, North Texas 38** (American), **Toledo 17, Buffalo 16** (MAC), **Georgia Southern 41, Louisiana Tech 17** (Sun Belt) and **Jacksonville State 20, Liberty 17** (Conference USA).
+
+The bracket was set on Sunday, Dec. 6. Georgia, Utah, Notre Dame and Wake Forest have first-round byes, and the first round is on campus:
 
 | Date | Time (ET) | Game | TV |
 |---|---|---|---|
-| Fri, Dec 18 | 8:00 p.m. | CFP first round | ESPN |
-| Sat, Dec 19 | Noon | CFP first round | ABC and ESPN |
-| Sat, Dec 19 | 3:30 p.m. | CFP first round | TNT and truTV |
-| Sat, Dec 19 | 7:30 p.m. | CFP first round | TNT and truTV |
+| Fri, Dec 18 | 8:00 p.m. | No. 9 Indiana at No. 8 BYU | ESPN |
+| Sat, Dec 19 | Noon | No. 11 Iowa at No. 6 Tennessee | ABC and ESPN |
+| Sat, Dec 19 | 3:30 p.m. | No. 12 Boise State at No. 5 Texas | TNT, TBS and truTV |
+| Sat, Dec 19 | 7:30 p.m. | No. 10 Texas Tech at No. 7 Miami | TNT, TBS and truTV |
 
-Two of the first-round games are on TNT and truTV, not an ESPN channel, so an antenna won't get them. [Sling TV](/go/sling/), [YouTube TV](/go/youtube-tv/), [Hulu + Live TV](/go/hulu-live/) and [DIRECTV Stream](/go/directv-stream/) carry TNT, and [HBO Max](/go/hbo-max/) streams TNT Sports' games. The CFP national championship is Monday, Jan. 25, 2027 at 7:30 p.m. ET on ABC from Allegiant Stadium in Las Vegas. Every bowl game's date, time and channel, plus the rest of the playoff, is in our [2026-27 bowl schedule TV guide](/guides/college-football-bowl-schedule-2026-27-tv-channels-what-channel-every-bowl-game-is-on/).
+The two TNT games aren't on an ESPN channel, so an antenna won't get them. [Sling TV](/go/sling/), [YouTube TV](/go/youtube-tv/), [Hulu + Live TV](/go/hulu-live/) and [DIRECTV Stream](/go/directv-stream/) carry TNT, and [HBO Max](/go/hbo-max/) streams TNT Sports' games. The quarterfinals, semifinals and the Jan. 25 national championship (7:30 p.m. ET, ABC and ESPN, Las Vegas) are in our [College Football Playoff bracket and TV schedule](/guides/college-football-playoff-2026-27-bracket-tv-schedule-what-channel-every-cfp-game-is-on/). Every bowl game's matchup and channel is in our [2026-27 bowl schedule TV guide](/guides/college-football-bowl-schedule-2026-27-tv-channels-what-channel-every-bowl-game-is-on/).
 
 ## Also on TV that weekend
 
 The week before is in our [college football rivalry week TV schedule](/guides/college-football-week-13-2026-tv-schedule-rivalry-week-black-friday-what-channel/). The NFL's Dec. 3-7 games are in the [NFL Week 13 TV schedule](/guides/nfl-week-13-2026-tv-schedule-what-channel-every-game-is-on/), and college hoops, including the ACC/SEC Challenge, is in the [college basketball TV schedule for Dec 1-7](/guides/college-basketball-tv-schedule-dec-1-7-2026-acc-sec-challenge-duke-florida-what-channel/). MLS Cup semifinals are in the [MLS Cup Playoffs schedule](/guides/mls-cup-playoffs-2026-tv-schedule-what-channel-every-game-is-on/), and the [tonight page](/) lists every game's channel each night.
 
-*Schedule source: ESPN college football (FBS) scoreboard listings as of Nov 21, 2026 (matchups, records, rankings and host stadiums updated from ESPN on Nov 30, and the Conference USA kickoff moved to 6 p.m. ET per Conference USA's Nov 28 announcement), with the SEC and Big Ten title game times confirmed by the SEC's 2026 broadcast schedule and the Big Ten, and the selection show time from the College Football Playoff's rankings schedule. Times and channels can change, so confirm with your provider before kickoff.*
+*Schedule source: ESPN college football (FBS) scoreboard listings as of Nov 21, 2026 (matchups, records, rankings and host stadiums updated from ESPN on Nov 30, and the Conference USA kickoff moved to 6 p.m. ET per Conference USA's Nov 28 announcement), with the SEC and Big Ten title game times confirmed by the SEC's 2026 broadcast schedule and the Big Ten, and the selection show time from the College Football Playoff's rankings schedule. Results and the CFP first-round matchups added Dec. 7 from ESPN's scoreboard and the ESPN Press Room's Dec. 6 CFP release. Times and channels can change, so confirm with your provider before kickoff.*
