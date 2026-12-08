@@ -1,7 +1,7 @@
 ---
 title: "Premier League TV Schedule, Matchweek 14 (Dec 5-6, 2026): What Channel Tottenham vs Arsenal, Chelsea vs Liverpool and Every Game Is On"
 h1: "What channel is the Premier League on this weekend? Matchweek 14 US TV schedule"
-description: "Premier League Matchweek 14 US TV schedule, Dec 5-6, 2026: the north London derby Tottenham vs Arsenal on USA Network, Chelsea vs Liverpool on NBCSN and Peacock, Forest vs Brighton on NBC, the Peacock-only Tyne-Wear derby, plus Matchweek 15 kickoff times."
+description: "Premier League Matchweek 14 US TV schedule, Dec 5-6, 2026: the north London derby Tottenham vs Arsenal on USA Network, Chelsea vs Liverpool on NBCSN and Peacock, Forest vs Brighton on NBC, the Peacock-only Tyne-Wear derby, plus Matchweek 15 channels."
 date: 2026-11-29
 faq:
   - q: "What channel is Tottenham vs Arsenal on?"
@@ -17,7 +17,7 @@ faq:
   - q: "What channel is Manchester United vs Coventry City on?"
     a: "Manchester United hosts Coventry City at Old Trafford on Saturday, Dec 5 at 10:00 a.m. ET. NBC Sports lists it on NBCSN, and it also streams live on Peacock."
   - q: "When is Matchweek 15 and what channel is it on?"
-    a: "Matchweek 15 runs Saturday, Dec 12 to Monday, Dec 14, 2026, headlined by Manchester City vs Chelsea (Saturday, 12:30 p.m. ET). NBC Sports has posted the kickoff times but not the US channels yet. Every game will be on NBC, USA Network or Peacock."
+    a: "Matchweek 15 runs Saturday, Dec 12 to Monday, Dec 14, 2026. Manchester City vs Chelsea (Saturday, 12:30 p.m. ET) is on NBC and Peacock, five games are on USA Network and four stream only on Peacock. See our Matchweek 15 TV schedule for every game's channel."
 ---
 **Short answer:** **Matchweek 14 (Saturday, Dec 5 and Sunday, Dec 6, 2026)** is all weekend, no midweek games. The headline is the **north London derby, Tottenham vs Arsenal, Sunday at 11:30 a.m. ET on USA Network**. **Chelsea vs Liverpool** opens the weekend **Saturday at 7:30 a.m. ET on NBCSN and [Peacock](/go/peacock/)**, and **Nottingham Forest vs Brighton is on NBC** (free with an [antenna](/go/antenna/)) Saturday at 12:30 p.m. ET. Three games stream **only on Peacock**, including Sunday's **Tyne-Wear derby, Newcastle vs Sunderland**. Our [tonight page](/) lists every game's channel each night.
 
@@ -53,20 +53,20 @@ Records are wins-draws-losses from ESPN's Premier League standings as of Nov 28,
 
 ## Matchweek 15 kickoff times (Dec 12 - Dec 14)
 
-NBC Sports has posted Matchweek 15 kickoff times but hasn't assigned US channels yet. Every game will be on NBC, USA Network or Peacock; we'll add channels when they're announced.
+NBC Sports has now assigned Matchweek 15 US channels (updated Dec. 8). Full details are in our [Matchweek 15 TV schedule](/guides/premier-league-tv-schedule-matchweek-15-2026-man-city-chelsea-liverpool-leeds-what-channel/).
 
-| Date | Time (ET) | Match | Stadium |
-|---|---|---|---|
-| Sat, Dec 12 | 10:00 a.m. | Fulham vs Brentford | Craven Cottage |
-| Sat, Dec 12 | 10:00 a.m. | Ipswich Town vs Newcastle United | Portman Road |
-| Sat, Dec 12 | 10:00 a.m. | Liverpool vs Leeds United | Anfield |
-| Sat, Dec 12 | 12:30 p.m. | Manchester City vs Chelsea | Etihad Stadium |
-| Sun, Dec 13 | 9:00 a.m. | Arsenal vs AFC Bournemouth | Emirates Stadium |
-| Sun, Dec 13 | 9:00 a.m. | Brighton & Hove Albion vs Everton | American Express Stadium |
-| Sun, Dec 13 | 9:00 a.m. | Sunderland vs Nottingham Forest | Stadium of Light |
-| Sun, Dec 13 | 11:30 a.m. | Coventry City vs Aston Villa | Coventry Building Society Arena |
-| Sun, Dec 13 | 2:00 p.m. | Crystal Palace vs Manchester United | Selhurst Park |
-| Mon, Dec 14 | 3:00 p.m. | Hull City vs Tottenham Hotspur | The MKM Stadium |
+| Date | Time (ET) | Match | Stadium | US TV / stream |
+|---|---|---|---|---|
+| Sat, Dec 12 | 10:00 a.m. | Fulham vs Brentford | Craven Cottage | Peacock only |
+| Sat, Dec 12 | 10:00 a.m. | Ipswich Town vs Newcastle United | Portman Road | Peacock only |
+| Sat, Dec 12 | 10:00 a.m. | Liverpool vs Leeds United | Anfield | USA Network |
+| Sat, Dec 12 | 12:30 p.m. | Manchester City vs Chelsea | Etihad Stadium | NBC, Peacock |
+| Sun, Dec 13 | 9:00 a.m. | Arsenal vs AFC Bournemouth | Emirates Stadium | Peacock only |
+| Sun, Dec 13 | 9:00 a.m. | Brighton & Hove Albion vs Everton | American Express Stadium | USA Network |
+| Sun, Dec 13 | 9:00 a.m. | Sunderland vs Nottingham Forest | Stadium of Light | Peacock only |
+| Sun, Dec 13 | 11:30 a.m. | Coventry City vs Aston Villa | Coventry Building Society Arena | USA Network |
+| Sun, Dec 13 | 2:00 p.m. | Crystal Palace vs Manchester United | Selhurst Park | USA Network |
+| Mon, Dec 14 | 3:00 p.m. | Hull City vs Tottenham Hotspur | The MKM Stadium | USA Network |
 
 ## Why Premier League games are confusing to find on US TV
 
@@ -92,4 +92,4 @@ To see all ten games you need Peacock plus a service with USA Network. Channel l
 
 The Thanksgiving-weekend games, including Arsenal vs Manchester City, and midweek Matchweek 13 are in our [Matchweeks 12-13 TV schedule](/guides/premier-league-tv-schedule-matchweek-12-13-2026-arsenal-man-city-what-channel/), and Matchweek 11 is in the [Matchweek 11 TV schedule](/guides/premier-league-tv-schedule-matchweek-11-2026-liverpool-man-united-what-channel/). Saturday, Dec 5 is also college football's championship Saturday, with the SEC and Big Ten title games, in our [conference championship TV schedule](/guides/college-football-conference-championship-games-2026-tv-schedule-sec-big-ten-what-channel/). The NBA Cup quarterfinals are Dec 4-5 on Prime Video (see the [NBA Cup knockout rounds TV schedule](/guides/nba-cup-2026-knockout-rounds-tv-schedule-quarterfinals-celtics-pistons-what-channel/)), college hoops is in the [Dec 1-7 college basketball schedule](/guides/college-basketball-tv-schedule-dec-1-7-2026-acc-sec-challenge-duke-florida-what-channel/), and the MLS conference semifinals are in the [MLS Cup Playoffs TV schedule](/guides/mls-cup-playoffs-2026-tv-schedule-what-channel-every-game-is-on/).
 
-*Schedule source: NBC Sports' 2026-27 Premier League schedule (US channels and kickoff times for Matchweek 14, kickoff times for Matchweek 15, updated Nov 28, 2026) and ESPN's Premier League listings for stadiums, kickoff times and standings, as of Nov 29, 2026. Times and channels can change, so check with NBC Sports or your provider before kickoff.*
+*Schedule source: NBC Sports' 2026-27 Premier League schedule (US channels and kickoff times for Matchweek 14, updated Nov 28, 2026; Matchweek 15 channels added Dec 8, 2026) and ESPN's Premier League listings for stadiums, kickoff times and standings, as of Nov 29, 2026. Times and channels can change, so check with NBC Sports or your provider before kickoff.*

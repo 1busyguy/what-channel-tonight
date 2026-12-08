@@ -108,7 +108,7 @@ England's traditional Boxing Day round is on Saturday, Dec 26 and Sunday, Dec 27
 | Sun, Dec 27 | 11:30 a.m. | Manchester United vs Nottingham Forest |
 | Sun, Dec 27 | 2:00 p.m. | Crystal Palace vs Arsenal |
 
-NBC Sports has the US rights to every Premier League match, so each one will be on NBC, USA Network, NBCSN or [Peacock](/go/peacock/). NBC hasn't assigned these games to channels yet, and kickoff times can still move for UK TV picks. Our [Matchweek 12-13 TV schedule](/guides/premier-league-tv-schedule-matchweek-12-13-2026-arsenal-man-city-what-channel/) shows how NBC usually splits a weekend.
+NBC Sports has the US rights to every Premier League match, so each one will be on NBC, USA Network, NBCSN or [Peacock](/go/peacock/). NBC Sports' own schedule (updated Dec. 7) lists the same kickoff times but hasn't assigned these games to channels yet, and times can still move for UK TV picks. Our [Matchweek 15 TV schedule](/guides/premier-league-tv-schedule-matchweek-15-2026-man-city-chelsea-liverpool-leeds-what-channel/) shows how NBC split the most recent weekend.
 
 ## Why you might not find your game on TV
 
