@@ -148,6 +148,7 @@ For the full season pattern of which nights belong to ESPN, TNT and NHL Network,
 
 ## Related schedules
 
+- [NHL TV schedule for Jan 12-18](/guides/nhl-tv-schedule-jan-12-18-2027-bruins-rangers-abc-mlk-day-tnt-what-channel/): next week, with Bruins at Rangers on ABC and a TNT doubleheader on MLK Day.
 - [NHL TV schedule for Dec 29-Jan 4](/guides/nhl-tv-schedule-dec-29-2026-jan-4-2027-winter-classic-avalanche-mammoth-tnt-what-channel/): last week's games, including the Winter Classic on New Year's Eve.
 - [NHL TV schedule for Dec 22-28](/guides/nhl-tv-schedule-dec-22-28-2026-christmas-break-blues-lightning-tnt-espn-plus-what-channel/), the Christmas break week.
 - [College basketball TV schedule for Jan 5-11](/guides/college-basketball-tv-schedule-jan-5-11-2027-vanderbilt-florida-michigan-state-ucla-duke-what-channel/), the same week.
