@@ -50,7 +50,6 @@ The other MLK Day games, from Canadiens at Sabres at 2:00 p.m. to Flames at Blac
 ## Every game this week, by day
 
 The local channels below are the US broadcasters listed by the NHL's schedule feed on Dec. 9. ESPN's listings matched on every game, time and national broadcast, though ESPN showed fewer local outlets for a few games (for example, no broadcaster for Penguins at Maple Leafs on Jan. 16, where the NHL lists SportsNet Pittsburgh). Times are Eastern. "No US TV listed" means neither source shows a US broadcaster for that game. "Prime Video, local" is the team's in-market Prime Video stream, not a national game.
-58 58 set()
 
 **Tuesday, Jan. 12**
 
@@ -164,6 +163,7 @@ For the full season pattern of which nights belong to ESPN, TNT and NHL Network,
 
 ## Related schedules
 
+- [NHL TV schedule for Jan 19-25](/guides/nhl-tv-schedule-jan-19-25-2027-stars-blackhawks-oilers-golden-knights-tnt-espn-what-channel/): next week, with a TNT doubleheader (Stars-Blackhawks, Oilers-Golden Knights) and Red Wings at Wild on ESPN.
 - [NHL TV schedule for Jan 5-11](/guides/nhl-tv-schedule-jan-5-11-2027-bruins-sabres-canadiens-tnt-espn-what-channel/): last week's games, including the Bruins on TNT twice.
 - [NHL TV schedule for Dec 29-Jan 4](/guides/nhl-tv-schedule-dec-29-2026-jan-4-2027-winter-classic-avalanche-mammoth-tnt-what-channel/), with the Winter Classic on New Year's Eve.
 - [College basketball TV schedule for Jan 5-11](/guides/college-basketball-tv-schedule-jan-5-11-2027-vanderbilt-florida-michigan-state-ucla-duke-what-channel/), the week before.
