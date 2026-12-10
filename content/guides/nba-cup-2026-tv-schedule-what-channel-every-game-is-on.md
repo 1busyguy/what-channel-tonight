@@ -134,7 +134,7 @@ Group play opened on Friday, Oct. 30. These are the 50 group games still to come
 
 Most NBA Cup games are regular local broadcasts with a Cup logo on them. If you live in one of the teams' home markets, the game is on that team's local channel. Some teams now air games on free local stations (like KJZZ for the Jazz, KSBI for the Thunder, KTLA for the Clippers or KUNP for the Trail Blazers), and several sell their own direct streams (Jazz+, Thunder App, ClipperVision, BlazerVision, MavsTV). Others stream locally on [DAZN](/go/dazn/) or air on a regional sports network you can get through cable, satellite, [DIRECTV Stream](/go/directv-stream/) or [Fubo](/go/fubo/) depending on your ZIP code.
 
-If you live outside both teams' markets, the local-only games are on [NBA League Pass](/go/nba-league-pass/). League Pass blacks out games in the teams' own markets, so it doesn't replace your local channel.
+If you live outside both teams' markets, the local-only games are on [NBA League Pass](/go/nba-league-pass/). League Pass blacks out games in the teams' own markets, so it doesn't replace your local channel. It's sold on NBA.com and also as an [NBA League Pass Prime Video Channel](https://www.amazon.com/gp/video/storefront/?benefitId=nbalp&contentId=nbalp&contentType=subscription&tag=aiguy76-20) (Prime membership required). As an Amazon Associate I earn from qualifying purchases.
 
 ## How to watch the NBA Cup without cable
 

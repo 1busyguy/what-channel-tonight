@@ -61,7 +61,7 @@ The pattern for the next two weeks looks like this:
 
 Most of the 82-game schedule isn't national. Those games air on the team's **local** broadcaster, which might be a regional sports network, an over-the-air station or the team's own app, and only inside its home territory. Each team page shows the local channel for every game, for example the [Knicks](/nba/new-york-knicks/), [Lakers](/nba/los-angeles-lakers/), [76ers](/nba/philadelphia-76ers/), [Cavaliers](/nba/cleveland-cavaliers/), [Warriors](/nba/golden-state-warriors/) and [Thunder](/nba/oklahoma-city-thunder/).
 
-If you live outside a team's market, [NBA League Pass](/go/nba-league-pass/) streams its non-national games. League Pass blacks out games local to you, so it doesn't replace your local channel.
+If you live outside a team's market, [NBA League Pass](/go/nba-league-pass/) streams its non-national games. League Pass blacks out games local to you, so it doesn't replace your local channel. You can buy League Pass on NBA.com or as an [NBA League Pass Prime Video Channel](https://www.amazon.com/gp/video/storefront/?benefitId=nbalp&contentId=nbalp&contentType=subscription&tag=aiguy76-20) (Prime membership required). As an Amazon Associate I earn from qualifying purchases.
 
 ## How to watch NBA national games without cable
 
