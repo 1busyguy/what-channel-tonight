@@ -1,7 +1,7 @@
 {% macro svc_links(svc, limit=8) %}
 <ul class="svc">
 {% for s in svc[:limit] %}
-  <li><a href="{{ url('/go/' ~ s.key ~ '/') }}" rel="sponsored nofollow" data-svc="{{ s.key }}">{{ s.name }}</a> <span>{{ s.blurb }}</span></li>
+  <li><a href="{{ svc_href(s) }}" {% if svc_rel(s) %}rel="{{ svc_rel(s) }}" {% endif %}data-svc="{{ s.key }}">{{ s.name }}</a> <span>{{ s.blurb }}</span></li>
 {% endfor %}
 </ul>
 {% endmacro %}
@@ -25,6 +25,6 @@
   {% if e.venue %}<p class="venue">{{ e.venue }}{% if e.city %}, {{ e.city }}{% endif %}</p>{% endif %}
   {{ chips(rows) }}
   {% set svc = services_for(rows) %}
-  {% if svc and e.state != 'post' %}<p class="stream">Stream legally: {% for s in svc[:4] %}<a href="{{ url('/go/' ~ s.key ~ '/') }}" rel="sponsored nofollow">{{ s.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+  {% if svc and e.state != 'post' %}<p class="stream">Stream legally: {% for s in svc[:4] %}<a href="{{ svc_href(s) }}" {% if svc_rel(s) %}rel="{{ svc_rel(s) }}" {% endif %}data-svc="{{ s.key }}">{{ s.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
 </article>
 {% endmacro %}

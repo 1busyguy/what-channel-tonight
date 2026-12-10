@@ -53,6 +53,28 @@ def abs_url(path):
     return CFG["SITE_URL"] + path
 
 
+AMAZON_DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+
+
+def svc_href(s):
+    """Where a service link points. Amazon Associates links (direct: true) go straight to amazon.com with our
+    tag (Amazon requires links to be identifiable, so never via /go/); internal: true points at our own page;
+    everything else goes through the /go/<key>/ click-tracking redirect."""
+    if s.get("direct"):
+        return s["url"]
+    if s.get("internal"):
+        return url(s["url"])
+    return url("/go/" + s["key"] + "/")
+
+
+def svc_rel(s):
+    if s.get("internal"):
+        return ""
+    if s.get("direct"):
+        return "sponsored nofollow noopener"
+    return "sponsored nofollow"
+
+
 # ---------------------------------------------------------------- networks
 def classify(name, market="local"):
     for r in NETRULES:
@@ -194,6 +216,25 @@ def local_networks(evs, team_id):
     return [classify(n) for n, _ in c.most_common(4)]
 
 
+def go_link_attrs(key):
+    """href/rel attributes for a markdown link written as /go/<key>/ (direct Amazon, internal page, or redirect)."""
+    s = {"key": key, **AFF[key]}
+    rel = svc_rel(s)
+    return f'href="{svc_href(s)}"' + (f' rel="{rel}"' if rel else "")
+
+
+def tag_amazon_links(body_html, fn):
+    """Every amazon.com link in a guide must carry our tag and Amazon-safe rel attributes."""
+    def fix(m):
+        href = m.group(1)
+        if "tag=aiguy76-20" not in href:
+            sys.exit(f"ABORT: untagged Amazon link in {fn}: {href}")
+        asin = re.search(r"/dp/([A-Z0-9]{10})", href)
+        return (f'<a href="{href}" rel="sponsored nofollow noopener" '
+                f'data-svc="amazon-{asin.group(1) if asin else "link"}"')
+    return re.sub(r'<a href="(https?://(?:www\.)?amazon\.com/[^"]*)"', fix, body_html)
+
+
 # ---------------------------------------------------------------- JSON-LD
 def sports_event_ld(ev, lg):
     d = {"@type": "SportsEvent", "name": ev["name"], "startDate": ev["start_utc"],
@@ -232,7 +273,7 @@ def ld_json(items, page):
 env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "templates")), autoescape=select_autoescape(["html"]),
                   trim_blocks=True, lstrip_blocks=True)
 env.globals.update(url=url, abs_url=abs_url, CFG=CFG, UPDATED=UPDATED, UPDATED_ISO=UPDATED_ISO, LEAGUES=LEAGUES,
-                   KIND_LABEL=KIND_LABEL, watch_rows=watch_rows, services_for=services_for, AFF=AFF,
+                   KIND_LABEL=KIND_LABEL, svc_href=svc_href, svc_rel=svc_rel, AMAZON_DISCLOSURE=AMAZON_DISCLOSURE, watch_rows=watch_rows, services_for=services_for, AFF=AFF,
                    channel_sentence=channel_sentence, TODAY=TODAY.isoformat())
 PAGES = []
 
@@ -409,7 +450,8 @@ def build(data):
         faqs = meta.get("faq") or []
         page["ld"] = ld_json([faq_ld(faqs)] if faqs else [], {**page, "path": path})
         body_html = markdown.markdown(body, extensions=["tables"])
-        body_html = re.sub(r'href="/go/([a-z0-9-]+)/"', lambda m: f'href="{url("/go/" + m.group(1) + "/")}" rel="sponsored nofollow"', body_html)
+        body_html = re.sub(r'href="/go/([a-z0-9-]+)/"', lambda m: go_link_attrs(m.group(1)), body_html)
+        body_html = tag_amazon_links(body_html, fn)
         body_html = re.sub(r'href="/(?!go/)', f'href="{BASE_PATH}/', body_html)
         write(path, "guide.html", page=page, body=body_html, faqs=faqs, meta=meta)
         guides.append({"title": meta["title"], "path": path, "description": meta["description"], "date": str(meta.get("date", ""))})
@@ -431,6 +473,8 @@ def build(data):
 
     # ---- /go/<service>/ click-tracking redirects (noindex, not in sitemap)
     for key, s in AFF.items():
+        if s.get("direct") or s.get("internal"):
+            continue  # Amazon links are never redirected; internal links need no redirect
         write(f"/go/{key}/", "go.html", page={"title": f"Going to {s['name']}...", "h1": f"Going to {s['name']}",
                                               "description": "", "noindex": True}, svc=s, key=key)
     write("/404.html", "404.html", page={"title": "Page not found", "h1": "Page not found", "description": "", "noindex": True})
