@@ -5,7 +5,7 @@ nfl:
 nba:
   in_market: "Most regular-season games air only inside the team's home territory, on its regional sports network, a local TV station, or the team's own streaming app. Games picked for national TV air on ESPN/ABC, NBC/Peacock or Prime Video."
   out_of_market: "Outside the team's territory, NBA League Pass streams games that aren't on national TV. Local games are blacked out on League Pass in the teams' home markets."
-  extra_services: [nba-league-pass]
+  extra_services: [nba-league-pass, nba-league-pass-prime]
 nhl:
   in_market: "Most games air inside the team's home territory on its regional network or a local broadcast station (some teams have moved to free over-the-air partners or their own app). National games air on ESPN/ABC or TNT/truTV, streaming on ESPN+ / HBO Max."
   out_of_market: "In the US, out-of-market games stream on ESPN+, which is why almost every game lists ESPN+. Local games are blacked out on ESPN+ inside the teams' home markets; NHL Center Ice is the cable/satellite option."
