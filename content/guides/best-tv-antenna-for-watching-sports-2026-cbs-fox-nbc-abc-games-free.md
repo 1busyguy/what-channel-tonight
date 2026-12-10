@@ -110,4 +110,4 @@ A larger four-loop version with reflectors, Hi-VHF elements, a 20-inch mast with
 
 An antenna only gets broadcast TV. For ESPN, TNT, regional sports networks and streaming-only games, you need a live TV streaming service such as [YouTube TV](/go/youtube-tv/), [Fubo](/go/fubo/), [Hulu + Live TV](/go/hulu-live/) or [Sling TV](/go/sling/), or the service that owns the game, such as [Prime Video](/go/prime-video/) for Thursday Night Football and the NBA Cup. Many fans use an antenna for the big network games and add one month of streaming only when a game needs it.
 
-Need a device to run those streaming apps? See our [Fire TV Stick vs Roku comparison](/guides/fire-tv-stick-vs-roku-for-watching-sports-which-streaming-device-to-buy/). Everything we recommend is a legal, licensed way to watch.
+Need a device to run those streaming apps? See our [Fire TV Stick vs Roku comparison](/guides/fire-tv-stick-vs-roku-for-watching-sports-which-streaming-device-to-buy/). Upgrading the screen too? See our [best TV for watching sports](/guides/best-tv-for-watching-sports-2026-sony-lg-tcl-hisense-picks/). Everything we recommend is a legal, licensed way to watch.

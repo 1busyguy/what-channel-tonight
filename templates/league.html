@@ -23,6 +23,6 @@
 <ul class="teamlist">{% for t in x.teams %}<li><a href="{{ url('/' ~ lg.key ~ '/' ~ t.slug ~ '/') }}">What channel is the {{ t.short }} {{ lg.noun }} on?</a></li>{% endfor %}</ul></section>
 {% endif %}
 {% if lg.key == 'nfl' %}<p><a href="{{ url('/nfl/thursday-night-football/') }}">Where to watch Thursday Night Football →</a></p>{% endif %}
-{% if lg.key in ('nfl', 'college-football', 'nba', 'nhl') %}<p class="gear">Games on CBS, FOX, NBC and ABC are free with an antenna: <a href="{{ url('/guides/best-tv-antenna-for-watching-sports-2026-cbs-fox-nbc-abc-games-free/') }}">best TV antenna for watching sports</a>. Need a streaming device? <a href="{{ url('/guides/fire-tv-stick-vs-roku-for-watching-sports-which-streaming-device-to-buy/') }}">Fire TV Stick vs Roku for sports</a>.</p>{% endif %}
+{% if lg.key in ('nfl', 'college-football', 'nba', 'nhl') %}<p class="gear">Games on CBS, FOX, NBC and ABC are free with an antenna: <a href="{{ url('/guides/best-tv-antenna-for-watching-sports-2026-cbs-fox-nbc-abc-games-free/') }}">best TV antenna for watching sports</a>. Need a streaming device? <a href="{{ url('/guides/fire-tv-stick-vs-roku-for-watching-sports-which-streaming-device-to-buy/') }}">Fire TV Stick vs Roku for sports</a>. Upgrading your screen? <a href="{{ url('/guides/best-tv-for-watching-sports-2026-sony-lg-tcl-hisense-picks/') }}">Best TV for watching sports</a>.</p>{% endif %}
 <p><a href="{{ url('/') }}">← Every game tonight, all leagues</a></p>
 {% endblock %}

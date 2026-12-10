@@ -65,4 +65,4 @@ Roku's top player: Wi-Fi 6, Dolby Vision, HDR10+ and Dolby Atmos, plus the recha
 - **You're on a tight budget and watch a few mainstream apps:** Fire TV Stick 4K Select, after checking app support.
 - **You mostly watch local CBS, FOX, NBC and ABC games:** skip the monthly bill and use an [antenna](/guides/best-tv-antenna-for-watching-sports-2026-cbs-fox-nbc-abc-games-free/). Add a stick only when you need a service for a cable-only game.
 
-Whatever you pick, the TV schedule is the same: [see what's on tonight](/) and choose a legal service for the game. We never recommend piracy or tricks to get around blackouts.
+Shopping for a new screen as well? See our [best TV for watching sports](/guides/best-tv-for-watching-sports-2026-sony-lg-tcl-hisense-picks/). Whatever you pick, the TV schedule is the same: [see what's on tonight](/) and choose a legal service for the game. We never recommend piracy or tricks to get around blackouts.
