@@ -33,8 +33,9 @@ peacock:
   blurb: NBC's streaming service; streams NBC sports broadcasts and Peacock exclusives.
 prime-video:
   name: Prime Video
-  url: https://www.amazon.com/primevideo
-  affiliate: false
+  url: https://www.amazon.com/gp/video/primesignup?tag=aiguy76-20
+  affiliate: true
+  direct: true   # Amazon Associates link (tag=aiguy76-20): rendered directly, never through /go/
   blurb: Thursday Night Football, NBA and some NHL/local games; included with Amazon Prime.
 espn:
   name: ESPN (ESPN+ / ESPN Unlimited)
@@ -71,6 +72,12 @@ nba-league-pass:
   url: https://www.nba.com/watch/league-pass-stream
   affiliate: false
   blurb: Out-of-market NBA games (local games are blacked out).
+nba-league-pass-prime:
+  name: NBA League Pass on Prime Video
+  url: https://www.amazon.com/gp/video/storefront/?benefitId=nbalp&contentId=nbalp&contentType=subscription&tag=aiguy76-20
+  affiliate: true
+  direct: true   # Amazon Associates link
+  blurb: Buy League Pass as a Prime Video Channel (Prime membership required). Local games are still blacked out.
 nhl-center-ice:
   name: NHL Center Ice
   url: https://www.nhl.com/info/nhl-center-ice
@@ -103,6 +110,7 @@ apple-tv:
   blurb: Apple's streaming service; every MLS match, including the MLS Cup Playoffs, is included with an Apple TV subscription.
 antenna:
   name: An over-the-air antenna
-  url: https://www.amazon.com/s?k=hdtv+antenna
+  url: /guides/best-tv-antenna-for-watching-sports-2026-cbs-fox-nbc-abc-games-free/
+  internal: true   # links to our own antenna buying guide (which has the tagged Amazon links)
   affiliate: false
   blurb: Free local CBS, FOX, NBC and ABC broadcasts with a one-time antenna purchase.

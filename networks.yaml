@@ -82,7 +82,7 @@
   services: [youtube-tv, fubo, sling, hulu-live, directv-stream]
 - names: [NBA League Pass]
   kind: league-pass
-  services: [nba-league-pass]
+  services: [nba-league-pass, nba-league-pass-prime]
   note: Out-of-market only; games are blacked out in the teams' home markets.
 - names: [Scripps Sports]
   kind: ota
