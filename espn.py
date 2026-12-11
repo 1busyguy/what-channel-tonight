@@ -113,6 +113,7 @@ def normalize(ev, lg):
         teams[c.get("homeAway", "home")] = {
             "id": t.get("id"), "name": t.get("displayName"), "short": t.get("shortDisplayName"),
             "abbr": t.get("abbreviation"), "score": c.get("score"),
+            "rank": ((c.get("curatedRank") or {}).get("current") or 99),
         }
     st = (ev.get("status") or comp.get("status") or {}).get("type", {})
     venue = comp.get("venue") or {}

@@ -40,3 +40,38 @@ summary{cursor:pointer;font-weight:600}
 .guide table{border-collapse:collapse}.guide td,.guide th{border:1px solid var(--line);padding:4px 8px}
 .foot{background:var(--soft);margin-top:40px;padding:14px 0;font-size:.85rem;color:var(--muted)}
 .foot a{color:var(--muted)}
+.cta-tonight{display:block;background:var(--brand);color:#fff;text-decoration:none;border-radius:8px;padding:12px 14px;margin:12px 0;font-weight:600}
+.cta-tonight small{display:block;font-weight:400;opacity:.9}
+.antenna-tip{font-size:.9rem;margin:4px 0 10px}
+.tn-tools{padding:6px 0;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:6px}
+.tabs button{flex:1;font:inherit;font-size:.9rem;border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:6px 4px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tabs small{display:block;font-size:.75rem;opacity:.85}
+.svcfilter{margin:8px 0 0}
+.svcfilter fieldset{border:0;padding:0;margin:6px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:2px 10px}
+.svcfilter legend{font-weight:600;font-size:.9rem;padding:0;margin-bottom:2px}
+.svcfilter label{font-size:.9rem;display:flex;gap:6px;align-items:center;min-height:32px}
+.linkbtn{font:inherit;font-size:.9rem;background:none;border:0;color:var(--brand);text-decoration:underline;cursor:pointer;padding:4px}
+.filterbar{font-size:.9rem;margin:6px 0 0}
+.dayh{margin-top:14px}
+.tgames{list-style:none;padding:0;margin:0}
+.tg{display:flex;gap:10px;border-bottom:1px solid var(--line);padding:8px 0}
+.tg-time{min-width:74px;font-weight:700;color:var(--brand);font-size:.92rem}
+.tg-time .st{display:block;font-weight:400;font-size:.8rem;color:var(--muted)}
+.tg-main{flex:1;min-width:0}
+.tg p{margin:0 0 2px}
+.mu{font-weight:600}
+.mu .at{color:var(--muted);font-weight:400}
+.sc{color:var(--fg);margin-left:2px}
+.tag{display:inline-block;font-size:.72rem;padding:1px 6px;border-radius:4px;color:#fff;letter-spacing:.02em}
+.tag.live{background:var(--acc)}.tag.final{background:#555}
+.is-live{background:#fff6f6}
+.ch{font-size:.88rem}
+.chip{display:inline-block;background:#e9f0ff;border-radius:5px;padding:0 6px;margin:2px 4px 2px 0}
+.chip.k-streaming{background:#eefaf0}
+.loc{color:var(--muted)}
+.badge{display:inline-block;font-size:.75rem;background:#fff4d6;border-radius:4px;padding:0 6px;margin-left:4px}
+.badge.ok{background:#e3f6e8}
+.tg .stream{font-size:.85rem}
+[hidden]{display:none!important}
