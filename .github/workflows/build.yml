@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "0 10 * * *"   # ~6 AM ET: morning refresh with today's games
     - cron: "0 21 * * *"   # ~5 PM ET: pre-game refresh (late TV changes)
+    - cron: "20 7 * * *"   # ~2:20 AM ET: new-day rebuild so /tonight/ rolls over even if no nightly page is pushed
   workflow_dispatch:
   push:
     branches: [main]

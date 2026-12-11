@@ -15,6 +15,10 @@ Safety rules:
 - The site builds into `.tmp_dist/` and only replaces `dist/` when validation passes: every NFL/NBA/NHL/MLB team page exists, no page is thin, and no `None` values leak into a page.
 - If the API is completely down and there's no cache, the build aborts and `dist/` is left untouched.
 
+## Tonight page (/tonight/)
+
+`tonight.py` + `templates/tonight.html` + `static/tonight.js`. Server-built HTML lists every game today (ET) for NFL, college football, NBA, men's college basketball (Top 25 or national TV), NHL, MLB, MLS, Premier League, Champions League and NASCAR, with Yesterday/Tomorrow tabs. The "My services" filter (saved in localStorage) uses the conservative channel map in `tonight.py`: "y" only for national channels a service carries nationwide; local, regional, unknown or market-dependent channels show as "Check your provider". Live/Final tags and unofficial scores are fetched in the browser from ESPN's public scoreboard JSON (it sends `Access-Control-Allow-Origin: *`) every 90 seconds while the tab is visible. The 2:20 AM ET cron rebuild rolls the page to the new day.
+
 ## Configure
 
 | File | What it holds |
