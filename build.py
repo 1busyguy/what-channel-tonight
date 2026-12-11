@@ -15,6 +15,7 @@ import markdown, yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 import espn
+import tonight as TN
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
@@ -180,6 +181,20 @@ def load_data(offline=False):
             if not teams:
                 teams = snap.get("teams", {}).get(k, [])
             data["teams"][k] = teams
+    data["extra"] = {}
+    for lg in TN.EXTRA_LEAGUES:  # /tonight/-only feeds: yesterday, today, tomorrow
+        k = lg["key"]
+        if offline:
+            ev = snap.get("extra", {}).get(k, [])
+        else:
+            print(f"Fetching {k} (tonight only) ...")
+            try:
+                ev, src = espn.fetch_league(lg, TODAY, 1, 1)
+            except Exception as e:
+                print(f"  ! {k} failed: {e}"); ev, src = [], {}
+            if not ev and snap.get("extra", {}).get(k):
+                ev = snap["extra"][k]
+        data["extra"][k] = ev
     total = sum(len(v) for v in data["leagues"].values())
     if total == 0:
         sys.exit("ABORT: no events for any league (API down and no cache). dist/ left untouched.")
@@ -188,7 +203,7 @@ def load_data(offline=False):
             sys.exit(f"ABORT: only {len(data['teams'].get(k, []))} {k} teams. dist/ left untouched.")
     os.makedirs(os.path.dirname(SNAP), exist_ok=True)
     with open(SNAP, "w") as f:
-        json.dump({"saved": UPDATED_ISO, "leagues": data["leagues"], "teams": data["teams"]}, f)
+        json.dump({"saved": UPDATED_ISO, "leagues": data["leagues"], "teams": data["teams"], "extra": data["extra"]}, f)
     return data
 
 
@@ -240,7 +255,7 @@ def sports_event_ld(ev, lg):
     d = {"@type": "SportsEvent", "name": ev["name"], "startDate": ev["start_utc"],
          "eventStatus": "https://schema.org/EventScheduled",
          "sport": {"football": "American football", "basketball": "Basketball", "hockey": "Ice hockey",
-                   "baseball": "Baseball", "racing": "Auto racing"}.get(lg["sport"], lg["sport"]),
+                   "baseball": "Baseball", "racing": "Auto racing", "soccer": "Soccer"}.get(lg["sport"], lg["sport"]),
          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode"}
     if ev.get("venue"):
         d["location"] = {"@type": "Place", "name": ev["venue"],
@@ -326,6 +341,68 @@ def opp_phrase(ev, team_id):
     if side_of(ev, team_id) == "home":
         return f"vs. the {(ev.get('away') or {}).get('name', 'TBD')}"
     return f"at the {(ev.get('home') or {}).get('name', 'TBD')}"
+
+
+def build_tonight(data, LC, guides):
+    days = [TODAY - dt.timedelta(days=1), TODAY, TODAY + dt.timedelta(days=1)]
+    ext = {l["key"]: l for l in TN.EXTRA_LEAGUES}
+    gpaths = [g["path"] for g in sorted(guides, key=lambda g: g["date"], reverse=True)]
+    leagues = []
+    for k in TN.ORDER:
+        if k in LG:
+            lg, evs, hub = LG[k], data["leagues"][k], url(f"/{k}/")
+            teams = {t["id"]: t["slug"] for t in LC[k]["teams"]} if lg.get("team_pages") else {}
+        elif k in ext:
+            lg, evs, teams = ext[k], data.get("extra", {}).get(k, []), {}
+            if k == "cbb":
+                evs = [e for e in evs if TN.cbb_keep(e)]
+            g = next((p for p in gpaths if p.startswith("/guides/" + lg["guide_prefix"])), None)
+            hub = url(g) if g else None
+        else:
+            continue
+        leagues.append((k, lg, evs, hub, teams))
+
+    def team_url(k, teams, t):
+        slug = teams.get((t or {}).get("id"))
+        return url(f"/{k}/{slug}/") if slug else None
+
+    panels = []
+    for d in days:
+        groups, n = [], 0
+        for k, lg, evs, hub, teams in leagues:
+            games = []
+            for e in sorted((e for e in evs if e["date_et"] == d.isoformat()), key=lambda e: e["start_utc"]):
+                rows = watch_rows(e)
+                yes, maybe, check = TN.availability(rows)
+                nat = [r for r in rows if r["where"] in ("National", "Regional")]
+                loc = [r for r in rows if r["where"] not in ("National", "Regional") and r["kind"] != "league-pass"]
+                games.append({"e": e, "nat": nat, "loc": list(dict.fromkeys(r["label"] for r in loc))[:4],
+                              "yes": " ".join(yes), "maybe": " ".join(maybe), "check": check,
+                              "svc": [s for s in services_for(rows) if s["key"] != "antenna"][:3],
+                              "away_url": team_url(k, teams, e.get("away")), "home_url": team_url(k, teams, e.get("home"))})
+            if games:
+                groups.append({"key": k, "lg": lg, "hub": hub, "games": games})
+                n += len(games)
+        rel = {-1: "Yesterday", 0: "Today", 1: "Tomorrow"}[(d - TODAY).days]
+        panels.append({"date": d.isoformat(), "rel": rel, "label": d.strftime("%a, %b %-d"), "groups": groups, "n": n})
+    today = panels[1]
+    espn_paths = {k: {"p": f"{lg['sport']}/{lg['league']}", "q": lg.get("params") or {}} for k, lg, *_ in leagues}
+    ld_items = [sports_event_ld(g["e"], {"sport": g_["lg"]["sport"]}) for g_ in today["groups"] for g in g_["games"]][:60]
+    names = [g_["lg"]["name"] for g_ in today["groups"]]
+    page = {"title": "What Channel Is the Game On Tonight? Every Game & Channel (Updated Daily)",
+            "h1": f"Every game on TV tonight: {TODAY.strftime('%A, %B %-d')}",
+            "description": (f"{today['n']} games today ({TODAY.strftime('%a, %b %-d')}): " if today["n"] else "Today's games: ") +
+                           (join_and(names) + ". " if names else "") +
+                           "Start times in ET, the TV channel or streaming service, live scores, and a filter for the services you have.",
+            "priority": "0.95", "crumbs": [("Home", "/"), ("Tonight", "/tonight/")]}
+    page["description"] = page["description"][:300]
+    page["ld"] = ld_json(ld_items, {**page, "path": "/tonight/"})
+    filters = collections.OrderedDict()
+    for grp, key, label in TN.FILTERS:
+        filters.setdefault(grp, []).append((key, label))
+    write("/tonight/", "tonight.html", page=page, panels=panels, today=today, filters=filters,
+          tonight_cfg=json.dumps({"built": TODAY.isoformat(), "leagues": espn_paths}).replace("</", "<\\/"),
+          antenna=AFF["antenna"])
 
 
 def build(data):
@@ -461,6 +538,9 @@ def build(data):
     page["ld"] = ld_json([], {**page, "path": "/guides/"})
     write("/guides/", "guides.html", page=page, guides=sorted(guides, key=lambda g: g["date"], reverse=True))
 
+    # ---- /tonight/: every game yesterday/today/tomorrow (ET), with filter data + live-score hooks
+    build_tonight(data, LC, guides)
+
     # ---- static pages
     for slug, title, desc in [("about", "About & Affiliate Disclosure", f"About {CFG['SITE_NAME']}, where our TV listings come from, and how we make money."),
                               ("privacy", "Privacy Policy", f"{CFG['SITE_NAME']} privacy policy: no ads trackers, no accounts, cookie-free analytics."),
@@ -506,6 +586,9 @@ def validate(team_count, data):
             errs.append(f"thin page {p['path']} ({p['html_len']} bytes)")
         if re.search(r">\s*None\s*<", txt):
             errs.append(f"'None' leaked into {p['path']}")
+    tp = os.path.join(TMP, "tonight", "index.html")
+    if not os.path.exists(tp) or TODAY.isoformat() not in open(tp).read():
+        errs.append("/tonight/ missing or not built for today")
     if errs:
         sys.exit("ABORT: validation failed, dist/ left untouched:\n  " + "\n  ".join(errs[:20]))
 

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<p class="lede">{% if today.n %}{{ today.n }} games on TV today across {{ today.groups|length }} {{ 'league' if today.groups|length == 1 else 'leagues' }}, grouped by league and sorted by start time (ET), with the channel or streaming service for each.{% else %}No major US games are on TV today. Check tomorrow's list below.{% endif %} National channels air everywhere; local channels only reach the teams' home markets.</p>
+<p class="antenna-tip"><a href="{{ url(antenna.url) }}">No cable? Watch broadcast games free with an antenna →</a></p>
+
+<div id="tn-tools" class="tn-tools" hidden>
+  <div class="tabs" role="tablist" aria-label="Day">
+    {% for p in panels %}<button type="button" role="tab" id="tab-{{ p.date }}" aria-controls="day-{{ p.date }}" aria-selected="{{ 'true' if p.rel == 'Today' else 'false' }}" data-date="{{ p.date }}"><span class="rel">{{ p.rel }}</span> <small>{{ p.label }}</small></button>{% endfor %}
+  </div>
+  <details class="svcfilter" id="svcfilter">
+    <summary>My services <span id="svc-count" class="muted"></span></summary>
+    <p class="small muted">Tick what you have. We'll show games you can watch on them. Saved on this device only.</p>
+    {% for grp, items in filters.items() %}
+    <fieldset><legend>{{ grp }}</legend>
+      {% for key, label in items %}<label><input type="checkbox" name="svc" value="{{ key }}"> {{ label }}</label>{% endfor %}
+    </fieldset>
+    {% endfor %}
+    <p><button type="button" id="svc-clear" class="linkbtn">Clear all</button></p>
+  </details>
+  <p class="filterbar" id="filterbar" hidden><span id="filter-msg"></span> <button type="button" id="show-all" class="linkbtn" aria-pressed="false">Show all games</button></p>
+  <p class="small muted" id="stale-note" hidden></p>
+</div>
+
+{% for p in [panels[1], panels[2], panels[0]] %}
+<section class="day" id="day-{{ p.date }}" data-date="{{ p.date }}" role="tabpanel" aria-labelledby="tab-{{ p.date }}"{% if p.rel != 'Today' %} hidden{% endif %}>
+  {% if p.rel != 'Today' %}<h2 class="dayh">{{ p.rel }}: {{ p.label }}</h2>{% endif %}
+  {% if not p.groups %}<p class="muted">No major games listed for {{ p.label }}.</p>{% endif %}
+  {% if p.groups|length > 1 %}<nav class="jump" aria-label="Leagues">{% for g in p.groups %}<a href="#{{ g.key }}-{{ p.date }}">{{ g.lg.short or g.lg.name }} ({{ g.games|length }})</a>{% endfor %}</nav>{% endif %}
+  {% for g in p.groups %}
+  <section class="lgroup" id="{{ g.key }}-{{ p.date }}" data-lg="{{ g.key }}">
+    <h2>{% if g.hub %}<a href="{{ g.hub }}">{{ g.lg.name }}</a>{% else %}{{ g.lg.name }}{% endif %} <small class="muted">{{ g.games|length }}</small></h2>
+    <ul class="tgames">
+    {% for x in g.games %}{% set e = x.e %}
+      <li class="tg{% if e.state == 'in' %} is-live{% elif e.state == 'post' %} is-final{% endif %}" data-id="{{ e.id }}" data-lg="{{ g.key }}" data-start="{{ e.start_utc }}" data-y="{{ x.yes }}" data-m="{{ x.maybe }}">
+        <div class="tg-time"><time datetime="{{ e.start_utc }}">{{ e.time_et|replace(' ET','') }}</time> <span class="st">{% if e.state == 'in' %}<b class="tag live">LIVE</b> {{ e.status }}{% elif e.state == 'post' %}<b class="tag final">{{ e.status or 'Final' }}</b>{% endif %}</span></div>
+        <div class="tg-main">
+          <p class="mu">{% if e.away and e.home %}{% for side, u in (('away', x.away_url), ('home', x.home_url)) %}{% set t = e[side] %}<span class="tm">{% if t.rank and t.rank <= 25 %}<small>#{{ t.rank }}</small> {% endif %}{% if u %}<a href="{{ u }}">{{ t.name }}</a>{% else %}{{ t.name }}{% endif %} <b class="sc" data-s="{{ side }}">{% if e.state != 'pre' and t.score is not none %}{{ t.score }}{% endif %}</b></span>{% if side == 'away' %} <span class="at">at</span> {% endif %}{% endfor %}{% else %}{{ e.name }}{% endif %}</p>
+          <p class="ch">{% if x.nat %}{% for r in x.nat %}<span class="chip k-{{ r.kind }}">{{ r.label }}{% if r.where == 'Regional' %} <small>(regional)</small>{% endif %}</span>{% endfor %}{% elif not x.loc %}<span class="muted">TV not announced yet</span>{% endif %}{% if x.loc %} <span class="loc">Local: {{ x.loc|join(', ') }}</span>{% endif %}<span class="badge" hidden></span></p>
+          {% if x.svc and e.state != 'post' %}<p class="stream">Stream: {% for s in x.svc %}<a href="{{ svc_href(s) }}" {% if svc_rel(s) %}rel="{{ svc_rel(s) }}" {% endif %}data-svc="{{ s.key }}">{{ s.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+        </div>
+      </li>
+    {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</section>
+{% endfor %}
+<p class="small muted" id="score-note">Live and Final tags and scores come from public schedule data and refresh about every 90 seconds while this page is open. They are a convenience, not official results, and can lag. Channel lineups and blackouts vary by ZIP code, so confirm with your provider. We only list legal, licensed ways to watch.</p>
+<p><a href="{{ url('/guides/how-to-find-what-channel-the-game-is-on/') }}">Why isn't the game on my channel? In-market vs. out-of-market, explained →</a></p>
+<script type="application/json" id="tn-cfg">{{ tonight_cfg|safe }}</script>
+<script src="{{ url('/static/tonight.js') }}" defer></script>
+{% endblock %}

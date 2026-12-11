@@ -1,5 +1,6 @@
 {% extends "base.html" %}{% from "_macros.html" import game %}
 {% block content %}
+<a class="cta-tonight" href="{{ url('/tonight/') }}">Tonight's TV guide: every game, channel and start time →<small>Filter by the services you have, with Live and Final tags.</small></a>
 <p class="lede">{% if n_today %}{{ n_today }} games and events today ({{ TODAY }}): NFL, NBA, NHL, MLB, college football and NASCAR, each with its start time, TV channel and legal streams.{% else %}No major games are scheduled today. Here's what's next in each league.{% endif %} National channels air everywhere. Local channels only reach the team's home market.</p>
 <nav class="jump">{% for x in LC.values() %}<a href="#{{ x.lg.key }}">{{ x.lg.name }} ({{ x.today|length }})</a>{% endfor %}</nav>
 {% for x in LC.values() %}
