@@ -19,6 +19,8 @@ faq:
 
 ## NBA national TV games, next two weeks
 
+For this week's full schedule with local channels, see the [NBA TV schedule for Dec 14-20, 2026](/guides/nba-tv-schedule-dec-14-20-2026-spurs-cavaliers-nbc-lakers-timberwolves-espn-warriors-raptors-prime-what-channel/).
+
 These are the national broadcasts listed on the current NBA schedule. All times are Eastern.
 
 | Date | Time (ET) | Matchup | National TV |
